@@ -2,15 +2,11 @@
   "schema": 2,
   "username": "Pedrowtst",
   "source": "GitHub GraphQL contributionCalendar",
-  "fetched_at": "2026-11-30T16:58:35+00:00",
-  "from": "2025-12-01",
-  "through": "2026-11-30",
-  "total": 934,
+  "fetched_at": "2026-12-01T23:55:38+00:00",
+  "from": "2026-01-01",
+  "through": "2026-12-01",
+  "total": 936,
   "monthly": [
-    {
-      "month": "2025-12",
-      "value": 0
-    },
     {
       "month": "2026-01",
       "value": 0
@@ -53,7 +49,11 @@
     },
     {
       "month": "2026-11",
-      "value": 168
+      "value": 170
+    },
+    {
+      "month": "2026-12",
+      "value": 0
     }
   ],
   "commits": 273,
